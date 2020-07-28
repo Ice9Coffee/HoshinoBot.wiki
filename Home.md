@@ -3,7 +3,7 @@ Welcome to the HoshinoBot wiki!
 _施工中_
 
 - [介绍](./introduction)
-- [部署](./deploy)
+- [部署指南](./deploy)
 - [插件开发](./develop)
 
 # 友情链接
